@@ -1,0 +1,11 @@
+# restic exclude patterns for image_holder.
+# Used by /home/forexsb/apps/restic/restic-backup.sh.
+# Runbook: /home/forexsb/apps/restic/restic-backup.md
+
+.git
+node_modules
+package-lock.json
+*.log
+
+# config/ (auth.json, sessions.json), db/meta.json and the public/store uploads
+# are deliberately included.
