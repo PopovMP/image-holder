@@ -13,6 +13,7 @@ const apiSearch = require("./routes/api-search");
 const apiUpload = require("./routes/api-upload");
 const viewsIndex = require("./routes/views-index");
 const viewsLogin = require("./routes/views-login");
+const botGuard = require("./bot-guard");
 
 const port = Number(process.env.PORT) || settings.port;
 const publicDir = path.join(__dirname, "public");
@@ -43,6 +44,7 @@ app.disable("x-powered-by");
 app.disable("etag");
 
 app.use(securityHeaders);
+app.use(botGuard.botGuard);
 app.use(morgan("dev", {skip: morganSkip}));
 
 // Static assets. Image files are served directly by nginx in production and

@@ -1,2 +1,48 @@
+# image-holder.forexsb.com robots.txt
+#
+# Public images under /store/ and /assets/ may be crawled and hot-linked.
+# Account and API routes stay private.
+
 User-agent: *
-Disallow:
+Allow: /store/
+Allow: /assets/
+Allow: /favicon.ico
+Disallow: /api/
+Disallow: /login
+Disallow: /logout
+
+# AI discovery crawlers: same public image surface.
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: CCBot
+User-agent: cohere-ai
+User-agent: Amazonbot
+User-agent: meta-externalagent
+Allow: /store/
+Allow: /assets/
+Disallow: /api/
+Disallow: /login
+Disallow: /logout
+
+# SEO/link-scraper bots with no discovery value: refused.
+User-agent: AhrefsBot
+User-agent: SemrushBot
+User-agent: MJ12bot
+User-agent: DotBot
+User-agent: BLEXBot
+User-agent: DataForSeoBot
+User-agent: SERankingBacklinksBot
+User-agent: trendictionbot
+User-agent: MirendilBot
+User-agent: RiverBot
+User-agent: KeenableBot
+User-agent: ElevenlabsCrawler
+User-agent: Mediatoolkitbot
+User-agent: tphotobot
+User-agent: ArchiveTeam ArchiveBot
+Disallow: /
